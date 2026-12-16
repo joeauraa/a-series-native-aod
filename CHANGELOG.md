@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.1
+
+- Keeps the Update button working, so future versions arrive through KernelSU.
+
 ## 3.0
 
 - The AOD app is AIonix's original, unchanged, with nothing else in the module.
