@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0
+
+- Ships Samsung's older AOD service, so the download drops from about 36 MB to 19 MB.
+- Starts faster.
+- The Always On Display on/off switch works again.
+
 ## 1.5
 
 - Installing over an existing copy works again. The installer warns instead of refusing.
