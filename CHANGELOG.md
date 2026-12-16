@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5
+
+- Installing over an existing copy works again. The installer warns instead of refusing.
+
 ## 1.4
 
 - Smoother animation when the clock moves on the lock screen.
