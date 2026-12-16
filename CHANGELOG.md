@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0
+
+- The AOD app is AIonix's original, unchanged, with nothing else in the module.
+
 ## 2.0
 
 - Ships Samsung's older AOD service, so the download drops from about 36 MB to 19 MB.
