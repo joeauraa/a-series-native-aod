@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0
+
+- Back to Samsung's own AOD service, with AOD wallpaper and screen protection.
+- Installs over the AIonix-based 3.x module instead of refusing.
+
 ## 3.1
 
 - Keeps the Update button working, so future versions arrive through KernelSU.
