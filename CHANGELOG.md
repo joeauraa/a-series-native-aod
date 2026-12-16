@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4
+
+- Smoother animation when the clock moves on the lock screen.
+- Bolder fonts for the clock on the cover display.
+- Includes the boot-reliability fix from 1.3, so the first boot after installing is less likely to hang.
+
 ## 1.2
 
 - Works on any Galaxy A-series model (SM-A*) instead of only A14-A18.
