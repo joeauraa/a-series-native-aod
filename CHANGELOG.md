@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0
+
+First stable build, published as 1.0. Same payload as the earlier 4.0 build, renamed.
+
+- Samsung's own AOD service, with AOD wallpaper and screen protection.
+- Installs over the AIonix-based 3.x module instead of refusing.
+- Carries the update link, so KernelSU offers new versions on its own.
+
 ## 4.0
 
 - Back to Samsung's own AOD service, with AOD wallpaper and screen protection.
