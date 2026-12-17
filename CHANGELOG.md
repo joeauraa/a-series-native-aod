@@ -1,9 +1,5 @@
 # Changelog
 
-## 1.0.1
-
-Test build for checking the in-app update flow. The AOD code is identical to 1.0; the module still reports version 1.0, with version code 42 so KernelSU offers the update.
-
 ## 1.0
 
 First stable build, published as 1.0. Same payload as the earlier 4.0 build, renamed.
