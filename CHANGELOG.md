@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+Build 43. AOD wallpaper mode and the brightness animation are off, so the wallpaper toggle takes effect and AOD appears instantly.
+
 ## 1.0
 
 First stable build, published as 1.0. Same payload as the earlier 4.0 build, renamed.
